@@ -1,0 +1,47 @@
+[
+    {
+        "timestamp": "2026-04-26 18:05:41.869417",
+        "city": "Cavite City",
+        "forecast_date": "2026-04-26",
+        "temperature": "35 \u00b0C",
+        "temperature_min": "N/A",
+        "temperature_max": "N/A",
+        "condition": "Partly sunny.",
+        "wind": "10 km/h",
+        "humidity": "46%",
+        "pressure": "1008 mbar",
+        "visibility": "7 km",
+        "dew_point": "22 \u00b0C",
+        "feels_like": "36 \u00b0C"
+    },
+    {
+        "timestamp": "2026-04-26 18:05:49.099769",
+        "city": "Cavite City",
+        "forecast_date": "2026-04-26",
+        "temperature": "35 \u00b0C",
+        "temperature_min": "N/A",
+        "temperature_max": "N/A",
+        "condition": "Partly sunny.",
+        "wind": "10 km/h",
+        "humidity": "46%",
+        "pressure": "1008 mbar",
+        "visibility": "7 km",
+        "dew_point": "22 \u00b0C",
+        "feels_like": "36 \u00b0C"
+    },
+    {
+        "timestamp": "2026-04-26 18:05:56.265181",
+        "city": "Cavite City",
+        "forecast_date": "2026-04-26",
+        "temperature": "35 \u00b0C",
+        "temperature_min": "N/A",
+        "temperature_max": "N/A",
+        "condition": "Partly sunny.",
+        "wind": "10 km/h",
+        "humidity": "46%",
+        "pressure": "1008 mbar",
+        "visibility": "7 km",
+        "dew_point": "22 \u00b0C",
+        "feels_like": "36 \u00b0C"
+    }
+]

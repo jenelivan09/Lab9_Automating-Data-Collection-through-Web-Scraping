@@ -1,0 +1,4 @@
+timestamp,city,forecast_date,temperature,temperature_min,temperature_max,condition,wind,humidity,pressure,visibility,dew_point,feels_like
+2026-04-26 18:04:12.632189,Cavite City,2026-04-26,35 °C,N/A,N/A,Partly sunny.,10 km/h,46%,1008 mbar,7 km,22 °C,36 °C
+2026-04-26 18:04:19.920616,Cavite City,2026-04-26,35 °C,N/A,N/A,Partly sunny.,10 km/h,46%,1008 mbar,7 km,22 °C,36 °C
+2026-04-26 18:04:27.103364,Cavite City,2026-04-26,35 °C,N/A,N/A,Partly sunny.,10 km/h,46%,1008 mbar,7 km,22 °C,36 °C
